@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Web Page</title>
+    <style>
+        html {
+            min-height: 100%;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            background-attachment: fixed;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 30px 40px;
+            line-height: 1.6;
+            color: #333;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            box-sizing: border-box;
+        }
+
+        @media (max-width: 740px) {
+            body {
+                margin: 20px 15px;
+                padding: 20px;
+            }
+        }
+
+        h1,
+        h2 {
+            color: #222;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 6px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 4px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 9px 18px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Section 1: Main Heading -->
+    <h1>Hello! I am Samir</h1>
+    <p>I am a student who is interested in web programming and software development.</p>
+    <p>I enjoy creating websites, learning new technologies, and building fun projects.</p>
+
+    <!-- Section 2: Subheading and Image -->
+    <h2>My Favorite Photo</h2>
+    <img src="https://picsum.photos/400/300" alt="A random beautiful landscape photo">
+
+    <!-- Section 3: More about me -->
+    <h2>About My Hometown</h2>
+    <p>I am from Nepal. Nepal is a beautiful country with mountains, hills, and many different cultures.</p>
+    <p>My favorite place is Ilam because of its beautiful green hills and peaceful environment.</p>
+
+    <!-- Section 4: Hobbies -->
+    <h2>My Hobbies</h2>
+    <ol>
+        <li>Watching movies and series</li>
+        <li>Playing video games</li>
+        <li>Traveling and exploring new places</li>
+        <li>Learning new programming languages</li>
+    </ol>
+
+    <!-- Section 5: Contact Information -->
+    <h2>Reach Me here</h2>
+    <ul>
+        <li>Email: <a href="mailto:samirbadaila.stu.ac.kr">samirbadaila.stu.ac.kr</a></li>
+        <li>GitHub: <a href="https://github.com/notsopreety" target="_blank">Samir Badaila</a></li>
+        <li>Website: <a href="https://www.samirb.com.np" target="_blank">My Personal Website</a></li>
+    </ul>
+
+    <h3>Connect with me <img src="https://cdn.discordapp.com/emojis/1128005322569691167.webp?size=80&animated=true"
+            width="28" style="vertical-align: middle;" /></h3>
+    <p align="left">
+        <a href="https://www.linkedin.com/in/samirbadaila/" target="_blank"><img
+                src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"
+                height="30" /></a>
+        <a href="https://x.com/notsopreety" target="_blank"><img
+                src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" height="30" /></a>
+        <a href="https://www.facebook.com/dev.samir.xyz" target="_blank"><img
+                src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white"
+                height="30" /></a>
+        <a href="https://www.instagram.com/notsopreetyy" target="_blank"><img
+                src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white"
+                height="30" /></a>
+        <a href="https://www.tiktok.com/@samirfxz" target="_blank"><img
+                src="https://img.shields.io/badge/TikTok-000000?style=flat&logo=tiktok&logoColor=white"
+                height="30" /></a>
+        <a href="https://t.me/samirxyz" target="_blank"><img
+                src="https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white"
+                height="30" /></a>
+        <a href="https://discord.com/users/931511745284038696" target="_blank"><img
+                src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white"
+                height="30" /></a>
+        <a href="https://www.reddit.com/user/notsopreety/" target="_blank"><img
+                src="https://img.shields.io/badge/Reddit-FF4500?style=flat&logo=reddit&logoColor=white"
+                height="30" /></a>
+        <a href="https://samirbadaila.com.np" target="_blank"><img
+                src="https://img.shields.io/badge/Site-4285F4?style=flat&logo=google-chrome&logoColor=white"
+                height="30" /></a>
+    </p>
+
+    <!-- Section 6: Send a Message -->
+    <h2 id="contact">Send me a message</h2>
+    <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="9154ff52-22b2-4f18-a5fb-8bdf249f0d50">
+
+        <p>
+            <label for="visitor-name">Your Name:</label><br>
+            <input type="text" id="visitor-name" name="name" placeholder="e.g., Samir Badaila" required>
+        </p>
+
+        <p>
+            <label for="visitor-email">Your Email:</label><br>
+            <input type="email" id="visitor-email" name="email" placeholder="name@example.com" required>
+        </p>
+
+        <p>
+            <label for="visitor-message">Your Message:</label><br>
+            <textarea id="visitor-message" name="message" rows="4" cols="45"
+                placeholder="Share your greeting, feedback, or thoughts..." required></textarea>
+        </p>
+
+        <p>
+            <button type="submit">Submit Form</button>
+        </p>
+    </form>
+
+    <hr>
+
+    <p style="text-align: center; margin-top: 20px;">
+        Page Views:<br>
+        <img src="https://count.getloli.com/@samirbadaila=booru-lewd" alt="Page Views Counter"
+            style="margin-top: 6px;" />
+    </p>
+
+    <hr>
+    <p>This page was was updated on Sept 21, 2026.</p>
+
+    <script src="oneko.js"></script>
+    <!-- oneko.js script is from https://github.com/adryd325/oneko.js cuz i like cats -->
+</body>
+
+</html>
